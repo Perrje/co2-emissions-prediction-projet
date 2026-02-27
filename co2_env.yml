@@ -1,0 +1,15 @@
+name: co2-env
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+dependencies:
+  - python
+  - numpy
+  - pandas
+  - seaborn 
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
+  - pip
