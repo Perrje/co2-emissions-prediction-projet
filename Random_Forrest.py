@@ -21,7 +21,7 @@ import math
 #%% **********************************************************************************
 # 2 - IMPORT DE LA BDD
 # ************************************************************************************
-df = pd.read_csv("C:\\Users\\julie\\Desktop\\Jérôme\\Data Scientist\\Dossier Formation\\JAN26-BDS-CO2\\cleaned_co2_dataset.csv",
+df = pd.read_csv("C:\\Users\\julie\\Desktop\\Jérôme\\Data Scientist\\Dossier Formation\\JAN26-BDS-CO2\\cleaned_co2_dataset_V2.csv",
                    sep=",")
 
 df.head()
